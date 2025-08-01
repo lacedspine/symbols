@@ -1,4 +1,4 @@
-<div align="center"> hi so here's some symbols after some dumpster diving i've been through ( none need to be credited these r literally just symbols i found through websites)
+<div align="center"> hi so here's some symbols after some dumpster diving i've been through ( none need to be credited unless stated otherwise, these r literally just symbols i found through websites)
 
 <div align="center"> ⏤  ݂ ㌟   ゙゙ ֯⠀⠀  ⬫ ⌣ 𓏵 ꕀ 𓂂 𓎟𓎟 ⺀ 𓂋⠀ ⪩ ⪨ 𓄯 𓈉 ⠀ 𝗓 ᶻ 𖥻 ◡  ◠ 𓈒 𓈒 𓈒 ➜  ✖ ♡ ♥ ❏ ヽ ヾ ㅅ ㅿ ㆂ ︿︿ ﹀﹀ ᶻᶻᶻ ⋆ ╳  𓍼 ◝ ◞ 𓈃  ⾕ ◗ 𓆩𓆪 𐂯 ␥   ᯥ ᯤ ꗃ 𓇿 𖤋 ꔛ ♡̶ ᨒ ャ ▭ ✧ 𖫓 ᝬ ﹅  ﹆ ★ 𓇬 ʬ 𓈈ㅤ⇄ ა ᠀     𑁯    ੭     ⩩    𖦹   ৎ    𖨂 𓄹    𓄼      ҂ 𓃉        𓇸         𓆇       ⸃       ⸰         ⬞     𐑥        ᠈    ⩌  ⩍ ꒷ ㄔ 㚼 𑁤  ≡ ■ ✦
   
