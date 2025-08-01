@@ -8,3 +8,5 @@
 
 <div align="center"> also some emoticons! (animals ones included)
 <div align="center"> ᵔᵕᵔ ₍ᐢ..ᐢ₎  (  ᵒ̴̶̷̤ ꒳ ᵒ̴̶̷̤｡ )   (⌯˃̶᷄ ⁻̫ ˂̶᷄⌯)♡ (⌒▽⌒) ꉂꉂ(๑˃▿˂๑)ｧ,､' (→ᯅ←) /ᐠ - ˕ -マㅤ ꈍᴗꈍ ˘ー˘  (´^｀)  (˚ ˃̣̣̥⌓˂̣̣̥ ) ૮₍´˶• . • ⑅ ₎ა   ૮ • ﻌ - ა⁩ ૮₍ ´• ˕ •` ₎ა ‎•᷅ࡇ•᷄ ₍˄·͈༝·͈˄₎◞ ଘ( ˊ♡ˋ )ଓ ( ¬ ᎑ ¬ ) (◍ ´꒳ ◍)
+<div align="center"> <img width="70" height="76" alt="Untitled284_20250711193810" src="https://github.com/user-attachments/assets/46eb3b13-a29d-4877-b739-8ba938e20ca4" />
+<div align="center"> aaandd to be added to.
